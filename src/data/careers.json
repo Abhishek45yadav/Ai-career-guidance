@@ -1,0 +1,23 @@
+[
+  {
+    "careerName": "Frontend Developer",
+    "description": "Build responsive websites using HTML, CSS and JavaScript.",
+    "requiredSkills": ["HTML", "CSS", "JavaScript", "React"],
+    "resources": [
+      {"title":"React Docs","url":"https://react.dev/"},
+      {"title":"freeCodeCamp","url":"https://www.freecodecamp.org/"}
+    ]
+  },
+  {
+    "careerName": "Data Analyst",
+    "description": "Work with SQL, Python and Excel to analyze data.",
+    "requiredSkills": ["SQL","Python","Pandas","Excel"],
+    "resources": [{"title":"Coursera Data Analyst","url":"https://www.coursera.org/"}]
+  },
+  {
+    "careerName": "Machine Learning Engineer",
+    "description": "Build ML models using Python and TensorFlow.",
+    "requiredSkills": ["Python","Machine Learning","Statistics","TensorFlow"],
+    "resources": []
+  }
+]
